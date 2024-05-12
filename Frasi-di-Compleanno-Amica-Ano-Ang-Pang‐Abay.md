@@ -1,6 +1,6 @@
 Sa pagdating ng kaarawan ng iyong kaibigan, nais mong ipakita sa kanya ang iyong pagmamahal at pagpapahalaga. At ang isa sa mga paraan upang gawin ito ay sa pamamagitan ng pagbibigay ng mga heartfelt at nakakatuwang mensahe ng pagbati.
 
-Kung naghahanap ka ng mga inspirasyon para sa mga salitang magpapasaya sa puso ng iyong kaibigan sa kanyang kaarawan, narito ang ilang mga [**Frasi di Compleanno Amica**](https://pangabay.com/it/frasi-di-compleanno-amica/)na tiyak na magpapangiti sa kanya:
+Kung naghahanap ka ng mga inspirasyon para sa mga salitang magpapasaya sa puso ng iyong kaibigan sa kanyang kaarawan, narito ang ilang mga [**Frasi di Compleanno Amica**](https://pangabay.com/it/frasi-di-compleanno-amica/) na tiyak na magpapangiti sa kanya:
 
 "Sa bawat paglipas ng taon, ang iyong kagandahan at kabutihan ay patuloy na nagbibigay inspirasyon sa akin. Maligayang kaarawan, kaibigan! Sana ay patuloy kang maging masaya at puno ng pag-asa."
 
